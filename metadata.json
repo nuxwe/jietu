@@ -1,0 +1,6 @@
+{
+  "name": "Intelligent Operation Dashboard",
+  "description": "A 1:1 replica of a industrial data monitoring dashboard built with Vue 2 and ECharts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
